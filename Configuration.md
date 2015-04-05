@@ -1,7 +1,7 @@
 # RPi/Python
 
 * [Python config](https://github.com/gavincabbage/gbot/tree/master/config) for web, feed and externals, including serial protocol
-* Python dependencies for [with](https://github.com/gavincabbage/gbot/blob/master/x_requirements.txt) and [without](https://github.com/gavincabbage/gbot/blob/master/requirements.txt) externals enabled.
+* Python requirements files for [with](https://github.com/gavincabbage/gbot/blob/master/x_requirements.txt) and [without](https://github.com/gavincabbage/gbot/blob/master/requirements.txt) externals enabled.
 
 # Arduino/C++
 
