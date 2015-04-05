@@ -1,6 +1,4 @@
-#Setup Notes
-
-## Raspberry Pi Setup
+# Raspberry Pi Setup
 
 1. Burned Raspbian to SD card and setup Pi on first boot
 2. Added users, including gbot user, and added gbot to sudoers file
@@ -8,6 +6,6 @@
 5. Cloned repo
 4. Installed Python virtualenv
 
-## Arduino Setup
+# Arduino Setup
 
 Build and upload without IDE using sudar/Arduino-Makefile
