@@ -1,6 +1,0 @@
-- [ ] Web Interface
-  - [ ] abc
-  - [ ] xyz
-- [ ] Arduino Externals
-- [ ] Raspberry Pi Externals
-- [ ] Arduino/Pi Communication
