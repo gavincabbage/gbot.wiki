@@ -9,6 +9,8 @@
 4. Installed Python virtualenv
 5. Built venv, including system site packages for smbus
   - required apt-get python-dev, python-smbus
+6. Installed `redis`
+  - http://redis.io/download
 
 # Arduino Setup
 
